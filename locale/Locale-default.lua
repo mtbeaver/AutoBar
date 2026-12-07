@@ -126,7 +126,6 @@ atl("Max Popup Height", "Max Popup Height")
 atl("Max Popup Height Desc", "Maximum Number of button rows for a popup")
 
 atl("Muffin.Gear.Trinket", "Muffin.Gear.Trinket")
-atl("Muffin.Stones.Soulstone", L["Consumable.Warlock.Soulstone"] or "Soulstone")
 
 atl("Muffin.Food.Health.Basic", "Muffin.Food.Health.Basic")
 atl("Consumable.Cooldown.Potion.Rejuvenation.Dreamless Sleep", "Consumable.Cooldown.Potion.Rejuvenation.Dreamless Sleep")
@@ -240,6 +239,9 @@ local quick_sets =
 	"Muffin.Misc.StartsQuest",
 	"Muffin.Stones.Mana",
 	"Muffin.Stones.Health",
+	"Muffin.Stones.Soulstone",
+	"Muffin.Stones.Firestone",
+	"Muffin.Stones.Spellstone",
 	"Muffin.Poison.Nonlethal",
 	"Muffin.Poison.Lethal",
 	"Spell.Warlock.Create Soulstone",
